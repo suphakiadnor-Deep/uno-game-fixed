@@ -1,0 +1,5 @@
+{
+  "name": "UNO Master",
+  "description": "A fully functional UNO-style card game with AI opponents and Gemini-powered strategic hints.",
+  "requestFramePermissions": []
+}
